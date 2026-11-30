@@ -10,7 +10,7 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.CleanEnergies">
+        android:theme="@style/Theme.CleanLogin">
 
         <activity
             android:name=".MainActivity"
@@ -27,7 +27,7 @@
             android:name=".CleanLanding"
             android:exported="false"
             android:label="CleanLanding"
-            android:theme="@style/Base.Theme.CleanEnergies.ActionBar" />
+            android:theme="@style/Theme.CleanLanding" />
     </application>
 
 </manifest>
