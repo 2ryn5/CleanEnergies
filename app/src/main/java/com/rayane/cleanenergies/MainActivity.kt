@@ -24,4 +24,5 @@ class MainActivity : AppCompatActivity() {
         val intent = Intent(this@MainActivity, CleanLanding::class.java)
         startActivity(intent)
     }
+
 }

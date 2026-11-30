@@ -19,7 +19,7 @@ class CleanLanding : AppCompatActivity() {
 
     // 2. Hacer que al pulsarla vuelva a CleanLogin
     override fun onSupportNavigateUp(): Boolean {
-        val intent = Intent(this, CleanLanding::class.java)
+        val intent = Intent(this, MainActivity::class.java)
         startActivity(intent)
         finish()
         return true
